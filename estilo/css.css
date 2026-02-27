@@ -1,0 +1,24 @@
+*{
+ padding: 0;
+ margin: 0;
+
+}
+
+img {
+    width: 500px;
+    height: 500px;
+    margin: 20px;
+}
+
+.fotos{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+
+.fotos figcaption {
+    display: flex;
+    padding: 20px;
+    margin-left: 40%;
+}
